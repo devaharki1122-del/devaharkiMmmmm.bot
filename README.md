@@ -1,0 +1,2 @@
+# devaharkiMmmmm.bot
+Im kurdish
